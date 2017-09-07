@@ -12,11 +12,11 @@ The **Agents**, written in Python, needs:
 * Python-nmap
 * Python-schedule
 * Python-jsonpickle
-* Python-request
+* Python-requests
 
 To install all required libraries and modules:
 
     sudo apt install nmap python-pip 
-    sudo pip install python-nmap python-schedule python-jsonpickle request
+    sudo pip install python-nmap schedule jsonpickle requests
 
 Should be enought to run Nidan agents :-)
