@@ -8,11 +8,11 @@ Nidan relies on some tools and libraries on your system.
 
 On Debian/Ubuntu systems, should be enought to install:
 
-   sudo apt install apache2 php7 mariadb-server
+    sudo apt install apache2 php7 mariadb-server
 
 and i suggest to install also phpmyadmin to manage database, with:
 
-   sudo apt install phpmyadmin
+    sudo apt install phpmyadmin
 
 **Agents**, written in Python, needs:
 
