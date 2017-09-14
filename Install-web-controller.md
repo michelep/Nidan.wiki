@@ -60,6 +60,8 @@ or, if you want to use SSL (**strongly suggested**):
 	</VirtualHost>
     </IfModule>
 
+Remember to create SSL keys and certs. A useful guide: [https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-16-04)
+
 (change DocumentRoot as you want)
 
 Then copy all files and directories in /web directory to DocumentRoot path (i.e. /home/web/default).
